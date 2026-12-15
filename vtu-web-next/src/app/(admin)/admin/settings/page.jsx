@@ -636,7 +636,7 @@ export default function AdminSettingsPage() {
             <CardContent className="p-5 space-y-4">
               <div className="space-y-2">
                 <label className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Support Email</label>
-                <Input value="mmtechglobe@gmail.com" readOnly className="h-11 rounded-xl bg-background/50 font-semibold" />
+                <Input value={getActiveBrand().supportEmail} readOnly className="h-11 rounded-xl bg-background/50 font-semibold" />
               </div>
               <div className="rounded-2xl border border-amber-300/80 bg-amber-50/70 p-4 text-sm text-amber-900 dark:border-amber-400/30 dark:bg-amber-500/10 dark:text-amber-100 flex items-start gap-3 shadow-sm">
                 <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />

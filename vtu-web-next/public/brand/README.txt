@@ -7,4 +7,4 @@ Files:
 - mmtechglobe-mark.svg and mmtechglobe-logo.svg: MMTechGlobe company assets.
 
 Support email:
-- mmtechglobe@gmail.com
+- support@meledata.ng
