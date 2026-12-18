@@ -12,6 +12,22 @@ This file is the primary reference for AI coding agents (Antigravity, Codex, etc
 
 ---
 
+## Verified Deployment & Git Repo Map (DO NOT MIX UP)
+
+| Brand / App | Live Domain | Hosting | GitHub Repo (`origin`) | Local Folder |
+|---|---|---|---|---|
+| **MELE DATA** (Web) | `meledata.ng` | Vercel (`meledata`) | `mustaphamelemustapha/vtu-frontend` | `/Users/mustaphamelemustapha/Code/VTU/vtu-frontend/vtu-web-next` |
+| **MELE DATA** (Backend) | `api.meledata.ng` | Coolify | `mustaphamelemustapha/vtu-backend` | `/Users/mustaphamelemustapha/Code/VTU/vtu-backend` |
+| **MZData** (Web) | `www.mzdata.org` | Vercel (`mz-data`) | `mustaphamelemustapha/MZDATA` | `/Users/mustaphamelemustapha/Code/MZDATA/vtu-web-next` |
+| **MZData** (Backend) | `api.mzdata.org` | Coolify | `mustaphamelemustapha/MZDATA` | `/Users/mustaphamelemustapha/Code/MZDATA/server` |
+| **Kulloma Data / Master** (Web) | `kullomadata.com` / `master-vtu-script.vercel.app` | Vercel (`kullomadata`) | `mustaphamelemustapha/master-vtu-script` | `/Users/mustaphamelemustapha/Code/vtu-master-platform/backend-core/vtu-web-next` |
+| **VTU Master** (Mobile + Template) | — | Play Store / App Store | `mustaphamelemustapha/master-vtu-script` | `/Users/mustaphamelemustapha/Code/vtu-master-platform` |
+| **WhatsApp / Voice AI** | `voice.meledata.ng` | Coolify | `mustaphamelemustapha/voice-saas-platform` | `/Users/mustaphamelemustapha/Code/voice-saas-platform` |
+
+> **CRITICAL:** Vercel's `meledata` (`meledata.ng`) deploys from `mustaphamelemustapha/vtu-frontend` (nested `vtu-web-next/`), **NOT** `mustaphamelemustapha/VTU`! Always push MELE DATA web changes to `vtu-frontend`.
+
+---
+
 ## Repository Structure
 
 ```
